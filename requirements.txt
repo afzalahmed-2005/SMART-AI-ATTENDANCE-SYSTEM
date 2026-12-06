@@ -1,0 +1,7 @@
+streamlit
+opencv-contrib-python>=4.8,<5
+joblib
+numpy
+pandas
+Pillow
+scikit-learn
